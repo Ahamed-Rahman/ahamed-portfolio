@@ -1,191 +1,111 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ahamed - Portfolio</title>
-  <link rel="stylesheet" href="style.css"/>
-  <!-- FontAwesome for icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="F. R. Ahamed, full-stack developer based in Kandy, Sri Lanka. Explore web and mobile projects, technical skills and experience.">
+<title>F. R. Ahamed | Full-stack developer</title>
+<link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-  <!-- Header -->
-  <header>
-    <nav>
-      <div class="nav-inner">
-        <div class="logo"><h1>Ahamed</h1></div>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-
-        <!-- Theme Toggle -->
-        <button id="themeToggle" class="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
-          <i class="fas fa-moon" aria-hidden="true"></i>
-          <span class="toggle-text">Dark</span>
-        </button>
-      </div>
-    </nav>
-
-    <section class="hero">
-      <!-- animated ribbons (background accents) -->
-      <div class="ribbon" aria-hidden="true"></div>
-      <div class="ribbon-2" aria-hidden="true"></div>
-
-      <div class="hero-text">
-        <h2>Crafting Code, Fueling Innovation</h2>
-        <p>
-          I'm Ahamed, a Computer Science graduate passionate about full-stack development, AI, and mobile applications.
-          Currently interning at CurveUp Pvt Ltd, I contribute to real-world software projects while building innovative solutions for the future.
-        </p>
-        <a href="#contact" class="btn">Get In Touch</a>
-      </div>
-    </section>
-  </header>
-
-  <!-- About -->
-  <section id="about" class="about-section">
-    <h2>About Me</h2>
-    <div class="about-content">
-      <img src="images/ahamed.jpeg" alt="Ahamed profile" class="profile-pic"/>
-      <div>
-        <p>
-          Hello! I am F. R. Ahamed, a Computer Science graduate (University of Bedfordshire) with an HND in Computing (SLIIT).
-          My expertise spans full-stack development (MERN), React Native, cloud deployment, and UI/UX with Figma.
-          At CurveUp Pvt Ltd, I’ve supported mobile app launches, handled data preparation for deployments, and provided technical support.
-          I enjoy solving problems and leading Agile projects end-to-end.
-        </p>
-        <div class="links-row">
-          <a class="link-chip" href="mailto:ahamedwebsite2002@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-          <a class="link-chip" href="https://github.com/Ahamed-Rahman" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
-          <a class="link-chip" href="http://www.linkedin.com/in/ahamedrahman" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience -->
-  <section id="experience" class="experience-section">
-    <h2>Work Experience</h2>
-    <div class="experience-card fade-in">
-      <h3>IT Intern — CurveUp Pvt Ltd <span class="time-range">(2025 – Present)</span></h3>
-      <ul>
-        <li>Supported app launches on Google Play Store & Apple App Store as part of the app team.</li>
-        <li>Assisted with data arrangement/preparation for deployment and testing.</li>
-        <li>Provided technical support for onboarding and troubleshooting.</li>
-        <li>Participated in team meetings, sharing feedback and technical insights.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section id="skills" class="skills-section">
-    <h2>Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-card fade-in">
-        <h3><i class="fas fa-code"></i> Programming & Frameworks</h3>
-        <p>JavaScript (ES6+), Node.js, React.js, React Native, Express.js, Python</p>
-      </div>
-      <div class="skill-card fade-in">
-        <h3><i class="fas fa-database"></i> Databases</h3>
-        <p>MongoDB, MySQL</p>
-      </div>
-      <div class="skill-card fade-in">
-        <h3><i class="fas fa-toolbox"></i> Tools & Platforms</h3>
-        <p>Git & GitHub, Postman, Docker (basic), VS Code, Figma</p>
-      </div>
-      <div class="skill-card fade-in">
-        <h3><i class="fas fa-cogs"></i> Other</h3>
-        <p>REST API Development, Agile/Scrum, AI/ML fundamentals, Cloud deployment (basic AWS/GCP)</p>
-      </div>
-      <div class="skill-card fade-in">
-        <h3><i class="fas fa-users"></i> Soft Skills</h3>
-        <p>Communication, Leadership, Teamwork, Problem-Solving, Time Management, Adaptability, Creativity, Analytical Thinking, Conflict Resolution, Continuous Learning</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="projects-section">
-    <h2>Projects</h2>
-    <div class="projects-wrap">
-      <div class="project-card fade-in">
-        <h3>Material Estimator App (MEA) – Final Year Project</h3>
-        <p>
-          MERN stack web app for ceiling/tile material estimation with custom algorithms and 2D visualization.
-          Includes dashboards, cost estimation, and multi-project management. AI optimization planned.
-        </p>
-        <a class="btn-outline" href="https://github.com/Ahamed-Rahman/Material-Estimator-App--MEA-" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
-      </div>
-
-      <div class="project-card fade-in">
-        <h3>Math Quiz Game</h3>
-        <p>
-          Interactive MERN stack quiz game using Banana API for dynamic math questions.
-          Features real-time feedback, score tracking, and a leaderboard.
-        </p>
-        <a class="btn-outline" href="https://github.com/Ahamed-Rahman/IQ-Based-Math-Game" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
-      </div>
-
-      <div class="project-card fade-in">
-        <h3>Siva Saloon Management System — Agile Group Project</h3>
-        <p>
-          Role: Project Manager & Backend Developer. Built authentication, booking, and online payment features with Node.js & MongoDB.
-          Adapted to online payments after client requirement changes.
-        </p>
-        <a class="btn-outline" href="https://github.com/Ahamed-Rahman/siva-saloon" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
-      </div>
-
-      <div class="project-card fade-in">
-        <h3>Fuel Station Management System (HND Project)</h3>
-        <p>
-          Inventory management system built with the MERN stack to streamline operations and reporting.
-        </p>
-        <a class="btn-outline" href="https://github.com/Ahamed-Rahman/ZenoFuelStation_ITP" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
-      </div>
-
-      <div class="project-card fade-in">
-        <h3>MindMap</h3>
-        <p>
-          A visualization and brainstorming tool for mapping ideas.
-        </p>
-        <a class="btn-outline" href="https://github.com/Ahamed-Rahman/MindMap" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="contact-section">
-    <h2>Contact Me</h2>
-    <p>If you'd like to get in touch, reach out via the form or email me directly.</p>
-
-    <div class="contact-container">
-      <div class="contact-info fade-in">
-        <p><i class="fas fa-envelope"></i> Email: <a href="mailto:ahamedwebsite2002@gmail.com">ahamedwebsite2002@gmail.com</a></p>
-        <p><i class="fas fa-map-marker-alt"></i> Location: Kandy, Sri Lanka</p>
-        <p><i class="fab fa-github"></i> <a href="https://github.com/Ahamed-Rahman" target="_blank" rel="noopener">github.com/Ahamed-Rahman</a></p>
-        <p><i class="fab fa-linkedin"></i> <a href="http://www.linkedin.com/in/ahamedrahman" target="_blank" rel="noopener">linkedin.com/in/ahamedrahman</a></p>
-      </div>
-
-      <div class="contact-form fade-in">
-        <form action="#">
-          <div class="form-group"><input type="text" name="name" placeholder="Your Name" required/></div>
-          <div class="form-group"><input type="email" name="email" placeholder="Your Email" required/></div>
-          <div class="form-group"><textarea name="message" rows="5" placeholder="Your Message" required></textarea></div>
-          <button type="submit" class="btn">Send Message</button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 Ahamed | All Rights Reserved</p>
-  </footer>
-
-  <script src="script.js"></script>
+<div class="top">
+<nav class="wrap">
+<a class="brand" href="#">
+<svg width="34" height="34" viewBox="0 0 36 36" fill="#234fff">
+<path d="M0 31L14 4H22L8 31ZM13 31L24 10L36 31H28L24 23L20 31Z"/>
+</svg>Ahamed</a>
+<div class="links">
+<a href="#projects">Projects</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</div>
+<button class="theme" aria-label="Dark theme" aria-pressed="false">☾</button>
+<a class="btn" href="mailto:ahamedwebsite2002@gmail.com">Let’s talk ↗</a>
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+</nav>
+</div>
+<header class="hero">
+<canvas aria-hidden="true">
+</canvas>
+<div class="wrap intro">
+<div class="eyebrow">Full-stack developer</div>
+<h1>Hi, I’m<br>
+<span>Ahamed.</span>
+</h1>
+<p>I build web and mobile apps in Kandy, Sri Lanka, from cricket auction tools to construction estimators.</p>
+<div class="actions">
+<a href="#projects" class="btn primary">View projects ↓</a>
+<a class="btn outline" href="https://github.com/Ahamed-Rahman">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+<path d="M12 0A12 12 0 0 0 8 23.3c.6.1.8-.2.8-.6v-2.2c-3.4.7-4.1-1.4-4.1-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6A4.6 4.6 0 0 1 5.4 8c-.1-.3-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a12 12 0 0 1 6.2 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.3 2.9.2 3.2a4.6 4.6 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.9 1.2.9 2.4v3.1c0 .4.2.7.8.6A12 12 0 0 0 12 0"/>
+</svg>GitHub ↗</a>
+</div>
+</div>
+<button class="motion">
+</button>
+</header>
+<main class="wrap">
+<section id="projects">
+<div class="row">
+<h2>Selected work<span>.</span>
+</h2>
+<button id="all">All projects (9) ↓</button>
+</div>
+<div id="filters" hidden>
+<button aria-pressed="true">All</button>
+<button>Business</button>
+<button>Sports & games</button>
+<button>Community</button>
+<button>Mobile</button>
+</div>
+<div class="grid">
+</div>
+</section>
+<section class="split" id="about">
+<div>
+<h2>About me<span>.</span>
+</h2>
+<img width="768" height="1024" loading="lazy" class="portrait" src="images/ahamed.jpeg" alt="F. R. Ahamed">
+</div>
+<div>
+<p>I’m F. R. Ahamed. I work across the interface, API and database. My interest in indoor cricket led me to build a tool for team owners to rehearse auction picks and keep track of squad limits.</p>
+<h3>IT Intern · CurveUp Pvt Ltd</h3>
+<p>I helped prepare data for testing and deployment, supported releases on Google Play and the App Store, and helped users troubleshoot onboarding issues.</p>
+<h3>Education</h3>
+<p>Computer Science · University of Bedfordshire<br>HND in Computing · SLIIT</p>
+</div>
+</section>
+<section class="split" id="skills">
+<h2>Skills & tools<span>.</span>
+</h2>
+<div>
+<h3>Web & mobile</h3>
+<p>JavaScript, React, React Native, HTML, CSS, Canvas API, Kotlin, Android Studio</p>
+<h3>Backend & data</h3>
+<p>Node.js, Express, REST APIs, JWT, MongoDB, MySQL, Supabase, Python, Java</p>
+<h3>Design & delivery</h3>
+<p>Figma, Git, GitHub, Postman, Cloudflare Workers, Netlify, Agile project management</p>
+<h3>Foundations</h3>
+<p>Docker, AWS, Google Cloud, machine learning</p>
+</div>
+</section>
+</main>
+<div id="contact">
+<div class="wrap">
+<h2>Let’s talk.</h2>
+<a href="mailto:ahamedwebsite2002@gmail.com">ahamedwebsite2002@gmail.com ↗</a> <button id="copy" aria-live="polite">Copy email</button>
+</div>
+</div>
+<footer class="wrap">© 2026 F. R. Ahamed<a href="https://www.linkedin.com/in/ahamedrahman">LinkedIn ↗</a>
+<a href="#">Back to top ↑</a>
+</footer>
+<dialog aria-label="Project details">
+<button aria-label="Close">×</button>
+<div>
+</div>
+</dialog>
+<script src="app.js">
+</script>
 </body>
 </html>
