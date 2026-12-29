@@ -15,28 +15,36 @@ $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('.links').class
 $('.links').onclick=()=>{$('.links').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}
 const projects=[
 ['HPL Auction','Cricket auction simulator','I built a practice auction for the Hill Country Indoor Premier League. A team owner can shortlist players, bid against nine simulated teams and track how retained players affect the remaining squad slots.','JavaScript · Supabase · Cloudflare Workers','','#361776'],
-['Material Estimator','Construction planning tool','For my final-year project I built a tool to estimate ceiling and tile quantities and costs. A 2D layout helps users check the plan before comparing estimates across projects.','React · Node.js · Express · MongoDB · Canvas API','Material-Estimator-App--MEA-','#2052ec'],
+['Material Estimator App','Final-year project · 2025','I built a MERN app that calculates ceiling panels, main tees, cross tees and wall angles from room dimensions. A 2D plan highlights tiles that need cutting. Users can enter prices, see costs update and compare saved projects on a dashboard.','React · Node.js · Express · MongoDB · Canvas API · JWT','Material-Estimator-App--MEA-','#2052ec'],
 ['LinkupMe.lk','Marketplace prototype','I designed a responsive marketplace prototype for a Sri Lankan client. The demo shows how visitors can browse products and services, compare listings and explore opportunities on smaller screens.','UI design · Responsive web development · Prototyping','','#067469'],
 ['Ahamed Technologies','Client portal preview','My software services site combines interactive demos with a client portal for quotations, invoices and project tracking. In the preview, clients can submit bank transfer or cash references for admin review.','CRM · PDF generation · Payment verification','','#102445'],
 ['Ithikaf Registration','Registration system','A dedicated registration project for people taking part in Ithikaf. The public repository contains the implementation.','Registration workflows','ithikaf-registration','#6244ba'],
-['Siva Saloon','Appointment management','As project manager and backend developer, I coordinated an Agile team and worked on authentication and appointment booking. When the client requested online payments, we adapted the booking flow.','Node.js · MongoDB · Agile','siva-saloon','#98405e'],
-['Zeno Fuel Station','Inventory management','Our HND project brought fuel station inventory and reporting into one system so staff could track stock and review operations.','MongoDB · Express · React · Node.js','ZenoFuelStation_ITP','#224362'],
-['MindMap','Android productivity app','An Android app that brings tasks and notes together so users can keep track of work and capture ideas in one place.','Kotlin · Android Studio','MindMap','#126666'],
-['Math Quiz','Interactive math game','The quiz loads dynamic puzzles from the Banana API, checks answers immediately and tracks scores on a leaderboard.','MERN · REST APIs','IQ-Based-Math-Game','#5633a6']]
+['Siva Saloon Management System','Project manager & backend developer · 2025','I led a five-person Scrum team and built APIs for appointments, services and user accounts. The system checks availability when customers book, separates customer and admin access, and supports sandbox payments.','MERN · JWT · bcrypt · REST APIs','siva-saloon','#98405e'],
+['Zeno Fuel Station Management System','Inventory & sales · 2023','I built modules for tracking fuel stock, recording sales and producing daily reports. The backend APIs keep inventory and transaction records together and reduce manual calculations.','React · Node.js · Express · MongoDB','ZenoFuelStation_ITP','#224362'],
+['MindMap','Android notes app · 2023','I built a native Android app for creating, editing and organizing notes. Users can search notes and filter by category. Room keeps notes available locally between sessions.','Kotlin · Android Studio · XML · Room · MVVM','MindMap','#126666'],
+['Math Quiz Game','Semester project · 2025','I built a timed quiz that loads questions from the Banana API and gives instant feedback. Players can sign in, save scores and compare results on a leaderboard.','React · Node.js · Express · MongoDB · REST APIs','IQ-Based-Math-Game','#5633a6']]
 function art(i){
 let bars=Array.from({length:10},(_,j)=>'<rect x="'+(89+j*22)+'" y="'+(179-(j*23%55))+'" width="10" height="'+(12+j*23%55)+'" rx="2" fill="#9155ff"/>').join('')
 let body=[
 '<g transform="rotate(-6 200 130)"><rect x="40" y="39" width="320" height="206" rx="12" fill="#100d26"/><text x="59" y="68" font-size="16" font-weight="bold">HPL  /  AUCTION</text><circle cx="291" cy="63" r="4" fill="#56f4aa"/><text x="301" y="67" font-size="10">LIVE</text><rect x="54" y="83" width="292" height="143" rx="7" fill="#231945"/><text x="74" y="109" font-size="12">Team budgets</text>'+bars+'<path d="M75 196H322" stroke="#937ddd"/></g>',
 '<defs><pattern id="plan" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="white" opacity=".6" fill="none"/></pattern></defs><g transform="translate(200 138) scale(1 .58) rotate(45)" stroke="white"><rect x="-109" y="-109" width="218" height="218" fill="url(#plan)" stroke-width="4"/><path d="M-109 -12H16V-109M16 -12H109M-20 109V40H-109" stroke-width="7" fill="none"/><path d="M-125 -109V109M-132 -109h14M-132 109h14M-109 -125H109M109 -132v14M-109 -132v14"/></g><text x="206" y="36" font-size="12">6.0 m</text>',
-'<g transform="rotate(7 200 130)"><rect x="92" y="25" width="216" height="330" rx="29" fill="white" stroke="#101a25" stroke-width="7"/><rect x="167" y="34" width="66" height="11" rx="6" fill="#101a25"/><text x="110" y="78" fill="#121f34" font-size="21" font-weight="bold">Linkup<tspan fill="#146ded">Me</tspan><tspan fill="#08845f">.lk</tspan></text><rect x="110" y="94" width="180" height="26" rx="12" fill="#edf1f6"/><text x="122" y="111" fill="#51607a" font-size="11">Search listings</text><rect x="110" y="133" width="180" height="78" rx="10" fill="#124bea"/><text x="123" y="165" font-size="16">Explore local</text><text x="123" y="186" font-size="16">services ↗</text><text x="110" y="239" font-size="14" fill="#161a26">Latest listings</text></g>'
+'<g transform="rotate(7 200 130)"><rect x="92" y="25" width="216" height="330" rx="29" fill="white" stroke="#101a25" stroke-width="7"/><rect x="167" y="34" width="66" height="11" rx="6" fill="#101a25"/><text x="110" y="78" fill="#121f34" font-size="21" font-weight="bold">Linkup<tspan fill="#146ded">Me</tspan><tspan fill="#08845f">.lk</tspan></text><rect x="110" y="94" width="180" height="26" rx="12" fill="#edf1f6"/><text x="122" y="111" fill="#51607a" font-size="11">Search listings</text><rect x="110" y="133" width="180" height="78" rx="10" fill="#124bea"/><text x="123" y="165" font-size="16">Explore local</text><text x="123" y="186" font-size="16">services<i class="arrow" aria-hidden="true"></i></text><text x="110" y="239" font-size="14" fill="#161a26">Latest listings</text></g>'
 ][i]||illustration(i)
 return '<div aria-hidden="true" class="art" style="--bg:linear-gradient(130deg,'+['#b892ff','#719aff','#77edc8'][i%3]+','+projects[i][5]+')"><svg viewBox="0 0 400 258" fill="white" font-family="G,sans-serif">'+body+'</svg></div>'
 }
 const categories=[2,1,1,1,3,1,1,4,2]
+// Keep original indices stable for shared links, illustrations and demos.
+const featured = [1, 5, 8, 7, 6]
+const displayOrder = [...featured, 0, 2, 3, 4]
 let category=0,expanded=false
 const dlg=$('dialog')
 function render(){
-$('.grid').innerHTML=projects.slice(0,expanded?9:3).map(([name,type],i)=>category && categories[i]!==category?'':'<button data-index="'+i+'" class="card">'+art(i)+'<h3>'+name+' <span>↗</span></h3><p>'+type+'</p></button>').join('')
+$('.grid').innerHTML=(expanded ? displayOrder : featured)
+ .filter(i => !category || categories[i] === category)
+ .map(i => {
+   const [name, type] = projects[i]
+   return '<button data-index="'+i+'" class="card">'+art(i)+'<h3>'+name+' <span>↗</span></h3><p>'+type+'</p></button>'
+ }).join('')
 document.querySelectorAll('.card').forEach(el=>el.onclick=()=>{
  const index=Number(el.dataset.index)
  history.pushState({fromCard:true},'', '#'+slugs[index])
@@ -54,10 +62,12 @@ function showProject(i){
  const preview=demo(i)
  $('dialog div').innerHTML='<div class="eyebrow">'+type+'</div><h2>'+title+'</h2><p>'+desc+'</p><p class="tags">'+stack+'</p>'+
  (preview?'<fieldset><legend>Interactive example</legend>'+preview+'</fieldset>':'')+
- (repo?'<a class="btn" href="https://github.com/Ahamed-Rahman/'+repo+'">View on GitHub ↗</a>':'')+
+ (repo?'<a class="btn" href="https://github.com/Ahamed-Rahman/'+repo+'">View on GitHub<i class="arrow" aria-hidden="true"></i></a>':'')+
  '<button class="next">Next project →</button>'
+ $('dialog .next').hidden = expanded && category > 0 && categories.filter(c => c === category).length === 1
  $('dialog .next').onclick=()=>{
-  const next=(i+1)%projects.length
+  const order = expanded && category ? displayOrder.filter(id => categories[id] === category) : displayOrder
+  const next = order[(order.indexOf(i)+1)%order.length]
   history.replaceState(history.state,'','#'+slugs[next])
   showProject(next)
  }
@@ -114,11 +124,11 @@ theme.onclick=()=>{
 const copy=$('#copy')
 copy.onclick=async()=>{
  try{
-  await navigator.clipboard.writeText('ahamedwebsite2002@gmail.com')
+  await navigator.clipboard.writeText('frahamed0720@gmail.com')
   copy.textContent='Copied ✓'
  }catch{
   const range=document.createRange()
-  range.setStart($('#contact a').firstChild,0);range.setEnd($('#contact a').firstChild,'ahamedwebsite2002@gmail.com'.length)
+  range.setStart($('#contact a').firstChild,0);range.setEnd($('#contact a').firstChild,'frahamed0720@gmail.com'.length)
   const sel=window.getSelection()
   sel.removeAllRanges();sel.addRange(range)
   copy.textContent='Select and copy the address'
@@ -132,6 +142,7 @@ function highlight(){
  links.forEach(a=>a.classList.toggle('active',a===active))
 }
 addEventListener('scroll',highlight,{passive:true});highlight()
+window.addEventListener('resize', highlight)
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape' && $('.links').classList.contains('open'))$('#menu').click()
 })

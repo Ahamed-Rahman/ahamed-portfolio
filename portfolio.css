@@ -145,3 +145,20 @@ select,input[type=number]{display:block;width:100%;font-size:16px;margin-top:5px
 output{width:100%;font:700 19px G;color:var(--blue)}
 @media(max-width:740px){.sculpture{inset:auto auto 0 50%;transform:translateX(-50%);width:250px}.intro{padding-bottom:260px}#skills>div{grid-template-columns:1fr}dialog{padding:22px}dialog h2{font-size:30px}}
 dialog>button{width:40px;height:40px;line-height:1;border-radius:50%;border:1px solid var(--line);margin:-6px -6px 0 6px}dialog>button:focus:not(:focus-visible){outline:0}
+
+#about .meta{font-size:16px;color:var(--blue);font-weight:bold}
+#about p+p{margin-top:12px}
+#about h3{margin-top:28px}
+dialog .next[hidden]{display:none}
+fieldset,.card,.split>*{min-width:0}
+dialog h2{overflow-wrap:anywhere}
+@media(max-width:900px) and (min-width:741px){
+  .sculpture{left:77%;width:39vw}
+}
+@media(max-width:370px){
+  nav .btn{padding:10px}
+  .actions .btn{font-size:13px}
+}
+.arrow{display:inline-block;width:.55em;height:.55em;border-top:2px solid;border-right:2px solid;position:relative;vertical-align:.12em;margin-left:.32em}
+.arrow::after{content:"";position:absolute;top:-1px;right:-1px;width:.7em;border-top:2px solid;transform-origin:right center;transform:rotate(-45deg)}
+.btn .arrow{margin-left:0}
